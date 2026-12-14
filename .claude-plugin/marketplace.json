@@ -1,0 +1,8 @@
+{
+  "name": "jutaku-skills",
+  "description": "ひとり受託の仕事を Claude Code で楽にするスキル（無料版）",
+  "owner": { "name": "nissy works" },
+  "plugins": [
+    { "name": "jutaku-free", "source": "./", "description": "聞き取り→一枚紙・週報・納品前点検の3本" }
+  ]
+}
