@@ -1,0 +1,8 @@
+{
+  "name": "jutaku-free",
+  "version": "1.1.0",
+  "description": "ひとり受託の Claude Code スキル3本（聞き取り→要件の一枚紙・非エンジニア向けの週報・納品前の合鍵と個人情報の点検）",
+  "author": { "name": "nissy works" },
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "keywords": ["受託", "フリーランス", "個人事業主", "週報", "納品前点検", "要件定義"]
+}
